@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tur paketlar — TRAVELUZ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="destinations.html" class="nav-link">Yo'nalishlar</a>
+        <a href="hotels.html" class="nav-link">Mehmonxonalar</a>
+        <a href="packages.html" class="nav-link active">Tur paketlar</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+      <div class="header-actions">
+        <a href="dashboard.html" class="header-btn"><i data-lucide="heart" style="width:20px;height:20px"></i><span class="badge-count fav-count" style="display:none">0</span></a>
+        <a href="#" class="header-btn" data-action="login"><i data-lucide="user" style="width:20px;height:20px"></i></a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Sayohatni rejalashtirish</a>
+        <button class="mobile-toggle"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Bosh sahifa</a><i data-lucide="chevron-right" style="width:14px;height:14px"></i><span>Tur paketlar</span></div>
+      <h1>Turistik paketlar</h1>
+      <p>Har qanday byudjet va istak uchun tayyor yechimlar</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="packages-grid" id="packagesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Planner -->
+  <section class="section" style="background:white">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Rejalashtirish</span>
+        <h2>Sayohatni rejalashtirish</h2>
+        <p>O'zingizga mos takliflarni toping</p>
+      </div>
+      <div class="planner-card">
+        <form id="plannerForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Yo'nalish</label>
+              <select name="destination">
+                <option value="all">Har qanday</option>
+                <option value="Samarqand">Samarqand</option>
+                <option value="Buxoro">Buxoro</option>
+                <option value="Xiva">Xiva</option>
+                <option value="Toshkent">Toshkent</option>
+                <option value="Chorvoq">Chorvoq</option>
+                <option value="Istanbul">Istanbul</option>
+                <option value="Dubai">Dubai</option>
+                <option value="Parij">Parij</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Budjet</label>
+              <select name="budget">
+                <option value="all">Har qanday</option>
+                <option value="low">500,000 so'm gacha</option>
+                <option value="medium">500,000 - 2,000,000</option>
+                <option value="high">2,000,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Sayohat turi</label>
+              <select name="type">
+                <option value="all">Barchasi</option>
+                <option value="Madaniy">Madaniy</option>
+                <option value="Tabiat">Tabiat</option>
+                <option value="Plyaj">Plyaj</option>
+                <option value="Hashamatli">Hashamatli</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Sayohatchilar</label>
+              <select name="travelers">
+                <option value="1">1 kishi</option>
+                <option value="2" selected>2 kishi</option>
+                <option value="3">3 kishi</option>
+                <option value="4">4+ kishi</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Takliflarni ko'rish</button>
+        </form>
+        <div id="plannerResults" class="hidden mt-40"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a><p>Premium sayohat platformasi.</p></div>
+        <div class="footer-col"><h4>Sahifalar</h4><ul><li><a href="destinations.html">Yo'nalishlar</a></li><li><a href="hotels.html">Mehmonxonalar</a></li><li><a href="packages.html">Paketlar</a></li></ul></div>
+        <div class="footer-col"><h4>Yordam</h4><ul><li><a href="contact.html">Aloqa</a></li><li><a href="dashboard.html">Kabinet</a></li></ul></div>
+        <div class="footer-col"><h4>Aloqa</h4><ul><li>+998 90 123 45 67</li><li>info@traveluz.uz</li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 TRAVELUZ</span><span>⚠️ Demo platforma</span></div>
+    </div>
+  </footer>
+  <button class="scroll-top"><i data-lucide="chevron-up" style="width:20px;height:20px"></i></button>
+  <div class="modal-overlay" id="loginModal"><div class="modal"><button class="modal-close" onclick="closeModal('loginModal')"><i data-lucide="x"></i></button><h3>Kirish</h3><form id="loginForm" class="auth-form"><div class="form-group"><label>Ism</label><input type="text" name="name" required></div><div class="form-group"><label>Email</label><input type="email" name="email" required></div><button type="submit" class="btn btn-primary btn-block">Kirish</button></form></div></div>
+  <script src="js/storage.js"></script>
+  <script src="js/destinations.js"></script>
+  <script src="js/hotels.js"></script>
+  <script src="js/packages.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

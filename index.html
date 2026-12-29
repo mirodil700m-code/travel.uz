@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRAVELUZ — Dunyoni kashf etish shu yerdan boshlanadi</title>
+  <meta name="description" content="TRAVELUZ — O'zbekiston va dunyo bo'ylab premium sayohat platformasi. Yo'nalishlar, mehmonxonalar, tur paketlar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>
+        TRAVELUZ
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Bosh sahifa</a>
+        <a href="destinations.html" class="nav-link">Yo'nalishlar</a>
+        <a href="hotels.html" class="nav-link">Mehmonxonalar</a>
+        <a href="packages.html" class="nav-link">Tur paketlar</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+      <div class="header-actions">
+        <a href="dashboard.html" class="header-btn" title="Sevimlilar">
+          <i data-lucide="heart" style="width:20px;height:20px"></i>
+          <span class="badge-count fav-count" style="display:none">0</span>
+        </a>
+        <a href="#" class="header-btn" data-action="login" title="Kirish">
+          <i data-lucide="user" style="width:20px;height:20px"></i>
+        </a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Sayohatni rejalashtirish</a>
+        <button class="mobile-toggle" aria-label="Menu">
+          <i data-lucide="menu" style="width:24px;height:24px"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i data-lucide="sparkles" style="width:16px;height:16px"></i>
+          Premium sayohat tajribasi
+        </div>
+        <h1>Dunyoni kashf etish aynan shu yerdan boshlanadi!</h1>
+        <p>O'zbekistonning qadimiy shaharlaridan tortib dunyoning eng go'zal manzillarigacha — TRAVELUZ bilan unutilmas sayohat.</p>
+        
+        <form class="search-panel" id="heroSearch">
+          <div class="search-field">
+            <label>Qayerga bormoqchisiz?</label>
+            <input type="text" name="destination" placeholder="Samarqand, Dubai, Parij...">
+          </div>
+          <div class="search-field">
+            <label>Jo'nash sanasi</label>
+            <input type="date" name="depart">
+          </div>
+          <div class="search-field">
+            <label>Qaytish sanasi</label>
+            <input type="date" name="return">
+          </div>
+          <div class="search-field">
+            <label>Sayohatchilar</label>
+            <select name="travelers">
+              <option value="1">1 kishi</option>
+              <option value="2" selected>2 kishi</option>
+              <option value="3">3 kishi</option>
+              <option value="4">4 kishi</option>
+              <option value="5">5+ kishi</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label>Sayohat turi</label>
+            <select name="type">
+              <option value="">Barchasi</option>
+              <option value="Madaniy">Madaniy</option>
+              <option value="Tabiat">Tabiat</option>
+              <option value="Plyaj">Plyaj</option>
+              <option value="Shahар">Shahar</option>
+              <option value="Hashamatli">Hashamatli</option>
+            </select>
+          </div>
+          <button type="submit" class="search-btn">
+            <i data-lucide="search" style="width:18px;height:18px"></i>
+            Qidirish
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section features">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Nega TRAVELUZ?</span>
+        <h2>Nima uchun bizni tanlashadi</h2>
+        <p>Minglab sayohatchilar ishonch bildirgan platforma</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="shield-check" style="width:28px;height:28px"></i></div>
+          <h3>Xavfsiz bron</h3>
+          <p>Barcha bronlar himoyalangan. Demo rejimda xavfsiz sinab ko'ring.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="map" style="width:28px;height:28px"></i></div>
+          <h3>12+ yo'nalish</h3>
+          <p>O'zbekiston va dunyo bo'ylab eng yaxshi manzillar.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="headphones" style="width:28px;height:28px"></i></div>
+          <h3>24/7 qo'llab-quvvatlash</h3>
+          <p>Har qanday savolga tezkor javob. Biz doimo yoningizdamiz.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="badge-percent" style="width:28px;height:28px"></i></div>
+          <h3>Eng yaxshi narxlar</h3>
+          <p>To'g'ridan-to'g'ri hamkorlik — eng qulay takliflar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Destinations -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Mashhur</span>
+        <h2>Mashhur yo'nalishlar</h2>
+        <p>Eng ko'p tanlanadigan manzillar</p>
+      </div>
+      <div class="cards-grid" id="popularDestinations"></div>
+      <div class="text-center mt-40">
+        <a href="destinations.html" class="btn btn-secondary">Barcha yo'nalishlar <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages Preview -->
+  <section class="section" style="background:white">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Paketlar</span>
+        <h2>Turistik paketlar</h2>
+        <p>Har qanday byudjet va istak uchun tayyor yechimlar</p>
+      </div>
+      <div class="packages-grid" id="homePackages"></div>
+      <div class="text-center mt-40">
+        <a href="packages.html" class="btn btn-secondary">Barcha paketlar <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Sharhlar</span>
+        <h2>Sayohatchilar fikrlari</h2>
+        <p>Mijozlarimiz nima deyishadi</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+          </div>
+          <p class="testimonial-text">"Samarqandga sayohat ajoyib o'tdi! Gid professional, mehmonxona qulay. TRAVELUZ orqali bron qilganimdan juda mamnunman."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Dilnoza">
+            <div>
+              <h4>Dilnoza Karimova</h4>
+              <span>Toshkent</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+          </div>
+          <p class="testimonial-text">"Dubai paketi ajoyib edi. Hammasi puxta tashkil etilgan. Narxlar ham juda qulay. Yana foydalanaman!"</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Jasur">
+            <div>
+              <h4>Jasur Abdullayev</h4>
+              <span>Samarqand</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:currentColor"></i>
+          </div>
+          <p class="testimonial-text">"Oilaviy paket bilan Chorvoqda dam oldik. Bolalar juda xursand bo'ldi. Xizmat a'lo darajada!"</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Malika">
+            <div>
+              <h4>Malika Toshmatova</h4>
+              <span>Buxoro</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Blog</span>
+        <h2>Sayohat blogi</h2>
+        <p>Foydali maslahatlar va ilhomlantiruvchi hikoyalar</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1596306499317-8490236098c8?w=600&q=80" alt="Samarqand">
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i data-lucide="calendar" style="width:12px;height:12px"></i> 12 Dek, 2025</span>
+              <span><i data-lucide="clock" style="width:12px;height:12px"></i> 5 daqiqa</span>
+            </div>
+            <h3>Samarqandda 3 kunda nima ko'rish kerak</h3>
+            <p>Registon, Shohi Zinda, Afrosiyob va boshqa muhim joylar haqida to'liq qo'llanma.</p>
+            <a href="#" class="blog-link">O'qish <i data-lucide="arrow-right" style="width:14px;height:14px"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Chorvoq">
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i data-lucide="calendar" style="width:12px;height:12px"></i> 8 Dek, 2025</span>
+              <span><i data-lucide="clock" style="width:12px;height:12px"></i> 4 daqiqa</span>
+            </div>
+            <h3>Chorvoqda eng yaxshi dam olish joylari</h3>
+            <p>Yozgi sezonda Chorvoq ko'li bo'yida qayerda qolish va nima qilish kerak.</p>
+            <a href="#" class="blog-link">O'qish <i data-lucide="arrow-right" style="width:14px;height:14px"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai">
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i data-lucide="calendar" style="width:12px;height:12px"></i> 1 Dek, 2025</span>
+              <span><i data-lucide="clock" style="width:12px;height:12px"></i> 7 daqiqa</span>
+            </div>
+            <h3>Dubai: birinchi marta boruvchilar uchun</h3>
+            <p>Viza, transport, ovqatlanish va asosiy diqqatga sazovor joylar.</p>
+            <a href="#" class="blog-link">O'qish <i data-lucide="arrow-right" style="width:14px;height:14px"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" style="background:white">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">FAQ</span>
+        <h2>Ko'p so'raladigan savollar</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            Bron qilish qanday ishlaydi?
+            <i data-lucide="chevron-down" style="width:20px;height:20px"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yo'nalish yoki paketni tanlang, bron formasini to'ldiring va yuboring. Bu demo platforma — haqiqiy to'lov amalga oshirilmaydi. Buyurtmangiz LocalStorage'da saqlanadi.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Narxlar nimalarni o'z ichiga oladi?
+            <i data-lucide="chevron-down" style="width:20px;height:20px"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Har bir paketda nimalar kiritilgani batafsil ko'rsatilgan. Odatda mehmonxona, nonushta, transfer va gid xizmati kiradi. Qo'shimcha xizmatlar alohida to'lanadi.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Bekor qilish mumkinmi?
+            <i data-lucide="chevron-down" style="width:20px;height:20px"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Demo rejimda buyurtmalar faqat sizning qurilmangizda saqlanadi. Haqiqiy tizimda bekor qilish shartlari paket turiga bog'liq bo'ladi.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Qanday to'lov usullari mavjud?
+            <i data-lucide="chevron-down" style="width:20px;height:20px"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Bu demo versiya — haqiqiy to'lov yo'q. Kelajakda bank kartasi, Payme, Click va boshqa usullar qo'shiladi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <h2>Yangiliklardan xabardor bo'ling</h2>
+      <p>Eng yaxshi takliflar va sayohat maslahatlarini emailingizga oling</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Email manzilingiz" required>
+        <button type="submit">Obuna bo'lish</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>
+            TRAVELUZ
+          </a>
+          <p>O'zbekiston va dunyo bo'ylab premium sayohat platformasi. Unutilmas taassurotlar uchun ishonchli hamkoringiz.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Telegram"><i data-lucide="send" style="width:18px;height:18px"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width:18px;height:18px"></i></a>
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width:18px;height:18px"></i></a>
+            <a href="#" aria-label="YouTube"><i data-lucide="youtube" style="width:18px;height:18px"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sahifalar</h4>
+          <ul>
+            <li><a href="destinations.html">Yo'nalishlar</a></li>
+            <li><a href="hotels.html">Mehmonxonalar</a></li>
+            <li><a href="packages.html">Tur paketlar</a></li>
+            <li><a href="about.html">Biz haqimizda</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Yordam</h4>
+          <ul>
+            <li><a href="contact.html">Aloqa</a></li>
+            <li><a href="dashboard.html">Kabinet</a></li>
+            <li><a href="booking.html">Bron qilish</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Aloqa</h4>
+          <ul>
+            <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+            <li><a href="mailto:info@traveluz.uz">info@traveluz.uz</a></li>
+            <li><a href="#">Toshkent, O'zbekiston</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 TRAVELUZ. Barcha huquqlar himoyalangan.</span>
+        <span>⚠️ Demo platforma — haqiqiy to'lov yo'q</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll top -->
+  <button class="scroll-top" aria-label="Yuqoriga">
+    <i data-lucide="chevron-up" style="width:20px;height:20px"></i>
+  </button>
+
+  <!-- Login Modal -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('loginModal')"><i data-lucide="x" style="width:20px;height:20px"></i></button>
+      <h3>Kirish / Ro'yxatdan o'tish</h3>
+      <p>Demo rejim — istalgan ma'lumot bilan kiring</p>
+      <form id="loginForm" class="auth-form">
+        <div class="form-group">
+          <label>Ism</label>
+          <input type="text" name="name" placeholder="Ismingiz" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="email@example.com" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Kirish</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/destinations.js"></script>
+  <script src="js/hotels.js"></script>
+  <script src="js/packages.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Home packages (first 3)
+    document.addEventListener('DOMContentLoaded', () => {
+      const el = document.getElementById('homePackages');
+      if (el) {
+        el.innerHTML = Packages.slice(0, 3).map(p => renderPackageCard(p)).join('');
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>

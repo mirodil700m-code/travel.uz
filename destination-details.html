@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yo'nalish tafsilotlari — TRAVELUZ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="destinations.html" class="nav-link active">Yo'nalishlar</a>
+        <a href="hotels.html" class="nav-link">Mehmonxonalar</a>
+        <a href="packages.html" class="nav-link">Tur paketlar</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+      <div class="header-actions">
+        <a href="dashboard.html" class="header-btn"><i data-lucide="heart" style="width:20px;height:20px"></i><span class="badge-count fav-count" style="display:none">0</span></a>
+        <a href="#" class="header-btn" data-action="login"><i data-lucide="user" style="width:20px;height:20px"></i></a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Sayohatni rejalashtirish</a>
+        <button class="mobile-toggle"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="detail-hero" id="detailHero" style="background-image:url('https://images.unsplash.com/photo-1596306499317-8490236098c8?w=1600&q=80')"></div>
+
+  <section class="section detail-content">
+    <div class="container">
+      <div class="detail-card">
+        <div class="detail-header">
+          <div>
+            <h1 id="detailTitle">Samarqand</h1>
+            <div class="detail-meta">
+              <div class="detail-meta-item"><i data-lucide="map-pin" style="width:16px;height:16px"></i> <span id="detailLocation">Samarqand viloyati</span></div>
+              <div class="detail-meta-item"><i data-lucide="star" style="width:16px;height:16px;fill:var(--sand);color:var(--sand)"></i> <span id="detailRating">4.9</span></div>
+              <div class="detail-meta-item"><i data-lucide="clock" style="width:16px;height:16px"></i> 3 kun</div>
+            </div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-size:1.8rem;font-weight:700;color:var(--primary)" id="detailPrice">450,000 so'm</div>
+            <div style="font-size:0.85rem;color:var(--gray-500)">/ kishi dan</div>
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button class="btn btn-secondary btn-sm" id="detailFavBtn"><i data-lucide="heart" style="width:16px;height:16px"></i> Sevimli</button>
+              <a href="booking.html" class="btn btn-primary btn-sm" id="detailBookBtn">Bron qilish</a>
+            </div>
+          </div>
+        </div>
+        <div class="detail-gallery" id="detailGallery"></div>
+        <div class="detail-description">
+          <h3>Tavsif</h3>
+          <div id="detailDesc">
+            <p>Yuklanmoqda...</p>
+          </div>
+        </div>
+        <div style="margin-top:32px">
+          <h3 style="margin-bottom:16px">Nimalar kiritilgan</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px">
+            <div class="amenity-tag" style="padding:10px 16px"><i data-lucide="check" style="width:14px;height:14px;color:var(--green)"></i> Mehmonxona</div>
+            <div class="amenity-tag" style="padding:10px 16px"><i data-lucide="check" style="width:14px;height:14px;color:var(--green)"></i> Nonushta</div>
+            <div class="amenity-tag" style="padding:10px 16px"><i data-lucide="check" style="width:14px;height:14px;color:var(--green)"></i> Transfer</div>
+            <div class="amenity-tag" style="padding:10px 16px"><i data-lucide="check" style="width:14px;height:14px;color:var(--green)"></i> Gid xizmati</div>
+            <div class="amenity-tag" style="padding:10px 16px"><i data-lucide="check" style="width:14px;height:14px;color:var(--green)"></i> Kirish chiptalari</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a><p>Premium sayohat platformasi.</p></div>
+        <div class="footer-col"><h4>Sahifalar</h4><ul><li><a href="destinations.html">Yo'nalishlar</a></li><li><a href="hotels.html">Mehmonxonalar</a></li></ul></div>
+        <div class="footer-col"><h4>Yordam</h4><ul><li><a href="contact.html">Aloqa</a></li><li><a href="dashboard.html">Kabinet</a></li></ul></div>
+        <div class="footer-col"><h4>Aloqa</h4><ul><li>+998 90 123 45 67</li><li>info@traveluz.uz</li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 TRAVELUZ</span><span>⚠️ Demo platforma</span></div>
+    </div>
+  </footer>
+  <button class="scroll-top"><i data-lucide="chevron-up" style="width:20px;height:20px"></i></button>
+  <script src="js/storage.js"></script>
+  <script src="js/destinations.js"></script>
+  <script src="js/hotels.js"></script>
+  <script src="js/packages.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

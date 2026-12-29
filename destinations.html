@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yo'nalishlar — TRAVELUZ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>
+        TRAVELUZ
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="destinations.html" class="nav-link active">Yo'nalishlar</a>
+        <a href="hotels.html" class="nav-link">Mehmonxonalar</a>
+        <a href="packages.html" class="nav-link">Tur paketlar</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+      <div class="header-actions">
+        <a href="dashboard.html" class="header-btn"><i data-lucide="heart" style="width:20px;height:20px"></i><span class="badge-count fav-count" style="display:none">0</span></a>
+        <a href="#" class="header-btn" data-action="login"><i data-lucide="user" style="width:20px;height:20px"></i></a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Sayohatni rejalashtirish</a>
+        <button class="mobile-toggle"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Bosh sahifa</a>
+        <i data-lucide="chevron-right" style="width:14px;height:14px"></i>
+        <span>Yo'nalishlar</span>
+      </div>
+      <h1>Sayohat yo'nalishlari</h1>
+      <p>O'zbekiston va dunyo bo'ylab 12 ta ajoyib manzil</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label>Qidirish</label>
+          <input type="text" id="searchInput" placeholder="Shahar, mamlakat...">
+        </div>
+        <div class="filter-group">
+          <label>Turi</label>
+          <select id="typeFilter">
+            <option value="all">Barchasi</option>
+            <option value="Madaniy">Madaniy</option>
+            <option value="Tabiat">Tabiat</option>
+            <option value="Plyaj">Plyaj</option>
+            <option value="Shahар">Shahar</option>
+            <option value="Hashamatli">Hashamatli</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Mamlakat</label>
+          <select id="countryFilter">
+            <option value="all">Barchasi</option>
+            <option value="O'zbekiston">O'zbekiston</option>
+            <option value="Turkiya">Turkiya</option>
+            <option value="BAA">BAA</option>
+            <option value="Maldiv">Maldiv</option>
+            <option value="Fransiya">Fransiya</option>
+            <option value="Gruziya">Gruziya</option>
+            <option value="Tailand">Tailand</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Saralash</label>
+          <select id="sortFilter">
+            <option value="default">Standart</option>
+            <option value="price-asc">Narx: arzon</option>
+            <option value="price-desc">Narx: qimmat</option>
+            <option value="rating">Reyting</option>
+          </select>
+        </div>
+      </div>
+      <div class="cards-grid" id="destinationsGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a>
+          <p>Premium sayohat platformasi.</p>
+        </div>
+        <div class="footer-col"><h4>Sahifalar</h4><ul><li><a href="destinations.html">Yo'nalishlar</a></li><li><a href="hotels.html">Mehmonxonalar</a></li><li><a href="packages.html">Paketlar</a></li></ul></div>
+        <div class="footer-col"><h4>Yordam</h4><ul><li><a href="contact.html">Aloqa</a></li><li><a href="dashboard.html">Kabinet</a></li></ul></div>
+        <div class="footer-col"><h4>Aloqa</h4><ul><li>+998 90 123 45 67</li><li>info@traveluz.uz</li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 TRAVELUZ</span><span>⚠️ Demo platforma</span></div>
+    </div>
+  </footer>
+
+  <button class="scroll-top"><i data-lucide="chevron-up" style="width:20px;height:20px"></i></button>
+
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('loginModal')"><i data-lucide="x"></i></button>
+      <h3>Kirish</h3>
+      <form id="loginForm" class="auth-form">
+        <div class="form-group"><label>Ism</label><input type="text" name="name" required></div>
+        <div class="form-group"><label>Email</label><input type="email" name="email" required></div>
+        <button type="submit" class="btn btn-primary btn-block">Kirish</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/destinations.js"></script>
+  <script src="js/hotels.js"></script>
+  <script src="js/packages.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloqa — TRAVELUZ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="destinations.html" class="nav-link">Yo'nalishlar</a>
+        <a href="hotels.html" class="nav-link">Mehmonxonalar</a>
+        <a href="packages.html" class="nav-link">Tur paketlar</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="contact.html" class="nav-link active">Aloqa</a>
+      </nav>
+      <div class="header-actions">
+        <a href="dashboard.html" class="header-btn"><i data-lucide="heart" style="width:20px;height:20px"></i><span class="badge-count fav-count" style="display:none">0</span></a>
+        <a href="#" class="header-btn" data-action="login"><i data-lucide="user" style="width:20px;height:20px"></i></a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Sayohatni rejalashtirish</a>
+        <button class="mobile-toggle"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Bosh sahifa</a><i data-lucide="chevron-right" style="width:14px;height:14px"></i><span>Aloqa</span></div>
+      <h1>Biz bilan bog'laning</h1>
+      <p>Savollaringiz bormi? Biz yordam berishga tayyormiz</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h2>Aloqa ma'lumotlari</h2>
+          <p>Har qanday savol, taklif yoki yordam uchun murojaat qiling. Biz 24/7 javob beramiz.</p>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i data-lucide="phone" style="width:22px;height:22px"></i></div>
+            <div>
+              <h4>Telefon</h4>
+              <p>+998 90 123 45 67</p>
+              <p>+998 71 200 00 00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i data-lucide="mail" style="width:22px;height:22px"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>info@traveluz.uz</p>
+              <p>support@traveluz.uz</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i data-lucide="map-pin" style="width:22px;height:22px"></i></div>
+            <div>
+              <h4>Manzil</h4>
+              <p>Toshkent shahri, Amir Temur ko'chasi 1</p>
+              <p>O'zbekiston</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i data-lucide="clock" style="width:22px;height:22px"></i></div>
+            <div>
+              <h4>Ish vaqti</h4>
+              <p>Dushanba - Shanba: 09:00 - 20:00</p>
+              <p>Yakshanba: 10:00 - 16:00</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card">
+          <h2 style="margin-bottom:8px;color:var(--dark)">Xabar yuborish</h2>
+          <p style="color:var(--gray-600);margin-bottom:24px;font-size:0.95rem">Formani to'ldiring, tez orada javob beramiz</p>
+          <form id="contactForm">
+            <div class="form-group">
+              <label>Ism *</label>
+              <input type="text" name="name" placeholder="Ismingiz" required>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" name="email" placeholder="email@example.com" required>
+            </div>
+            <div class="form-group">
+              <label>Telefon</label>
+              <input type="tel" name="phone" placeholder="+998 90 123 45 67">
+            </div>
+            <div class="form-group">
+              <label>Xabar *</label>
+              <textarea name="message" rows="5" placeholder="Xabaringizni yozing..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              <i data-lucide="send" style="width:18px;height:18px"></i>
+              Yuborish
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a><p>Premium sayohat platformasi.</p></div>
+        <div class="footer-col"><h4>Sahifalar</h4><ul><li><a href="destinations.html">Yo'nalishlar</a></li><li><a href="hotels.html">Mehmonxonalar</a></li><li><a href="packages.html">Paketlar</a></li></ul></div>
+        <div class="footer-col"><h4>Yordam</h4><ul><li><a href="contact.html">Aloqa</a></li><li><a href="dashboard.html">Kabinet</a></li></ul></div>
+        <div class="footer-col"><h4>Aloqa</h4><ul><li>+998 90 123 45 67</li><li>info@traveluz.uz</li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 TRAVELUZ</span><span>⚠️ Demo platforma</span></div>
+    </div>
+  </footer>
+  <button class="scroll-top"><i data-lucide="chevron-up" style="width:20px;height:20px"></i></button>
+  <div class="modal-overlay" id="loginModal"><div class="modal"><button class="modal-close" onclick="closeModal('loginModal')"><i data-lucide="x"></i></button><h3>Kirish</h3><form id="loginForm" class="auth-form"><div class="form-group"><label>Ism</label><input type="text" name="name" required></div><div class="form-group"><label>Email</label><input type="email" name="email" required></div><button type="submit" class="btn btn-primary btn-block">Kirish</button></form></div></div>
+  <script src="js/storage.js"></script>
+  <script src="js/destinations.js"></script>
+  <script src="js/hotels.js"></script>
+  <script src="js/packages.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

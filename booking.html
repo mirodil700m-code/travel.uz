@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bron qilish — TRAVELUZ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="destinations.html" class="nav-link">Yo'nalishlar</a>
+        <a href="hotels.html" class="nav-link">Mehmonxonalar</a>
+        <a href="packages.html" class="nav-link">Tur paketlar</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+      <div class="header-actions">
+        <a href="dashboard.html" class="header-btn"><i data-lucide="heart" style="width:20px;height:20px"></i><span class="badge-count fav-count" style="display:none">0</span></a>
+        <a href="#" class="header-btn" data-action="login"><i data-lucide="user" style="width:20px;height:20px"></i></a>
+        <button class="mobile-toggle"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Bosh sahifa</a><i data-lucide="chevron-right" style="width:14px;height:14px"></i><span>Bron qilish</span></div>
+      <h1>Bron qilish</h1>
+      <p>Sayohatingizni band qiling — demo rejim</p>
+    </div>
+  </section>
+
+  <section class="booking-section">
+    <div class="container">
+      <div class="booking-layout">
+        <div class="booking-form-card">
+          <h2>Bron formasi</h2>
+          <div class="demo-notice">
+            <i data-lucide="alert-triangle" style="width:20px;height:20px;flex-shrink:0"></i>
+            <span>Bu demo rejim. Haqiqiy bron yoki to'lov amalga oshirilmaydi. Ma'lumotlar faqat brauzeringizda saqlanadi.</span>
+          </div>
+          <form id="bookingForm" data-base-price="450000">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Ism familiya *</label>
+                <input type="text" name="name" placeholder="To'liq ismingiz" required>
+                <span class="error">Bu maydon to'ldirilishi shart</span>
+              </div>
+              <div class="form-group">
+                <label>Telefon *</label>
+                <input type="tel" name="phone" placeholder="+998 90 123 45 67" required>
+                <span class="error">Telefon raqami noto'g'ri</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Yo'nalish *</label>
+              <select name="destination" required>
+                <option value="">Tanlang...</option>
+                <option value="Samarqand">Samarqand</option>
+                <option value="Buxoro">Buxoro</option>
+                <option value="Xiva">Xiva</option>
+                <option value="Toshkent">Toshkent</option>
+                <option value="Shahrisabz">Shahrisabz</option>
+                <option value="Chorvoq">Chorvoq</option>
+                <option value="Istanbul">Istanbul</option>
+                <option value="Dubai">Dubai</option>
+                <option value="Maldiv orollari">Maldiv orollari</option>
+                <option value="Parij">Parij</option>
+                <option value="Tbilisi">Tbilisi</option>
+                <option value="Bangkok">Bangkok</option>
+              </select>
+              <span class="error">Yo'nalishni tanlang</span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Sayohat sanasi *</label>
+                <input type="date" name="date" required>
+                <span class="error">Sanani tanlang</span>
+              </div>
+              <div class="form-group">
+                <label>Sayohatchilar soni *</label>
+                <select name="travelers" required>
+                  <option value="1">1 kishi</option>
+                  <option value="2" selected>2 kishi</option>
+                  <option value="3">3 kishi</option>
+                  <option value="4">4 kishi</option>
+                  <option value="5">5 kishi</option>
+                  <option value="6">6+ kishi</option>
+                </select>
+                <span class="error">Sonini tanlang</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Qo'shimcha izoh</label>
+              <textarea name="note" rows="3" placeholder="Maxsus so'rovlaringiz..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              <i data-lucide="send" style="width:18px;height:18px"></i>
+              Buyurtma yuborish
+            </button>
+          </form>
+        </div>
+        <div class="booking-summary">
+          <h3>Buyurtma xulosasi</h3>
+          <div class="summary-item"><span>Yo'nalish</span><span id="summaryDest">—</span></div>
+          <div class="summary-item"><span>Sana</span><span id="summaryDate">—</span></div>
+          <div class="summary-item"><span>Sayohatchilar</span><span id="summaryTravelers">2 kishi</span></div>
+          <div class="summary-item"><span>Narx (1 kishi)</span><span id="summaryPrice">—</span></div>
+          <div class="summary-total"><span>Jami</span><span id="summaryTotal">—</span></div>
+          <p style="margin-top:16px;font-size:0.8rem;color:var(--gray-500);text-align:center">Demo — to'lov amalga oshirilmaydi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Modal -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal" style="text-align:center">
+      <div class="success-icon"><i data-lucide="check" style="width:32px;height:32px"></i></div>
+      <h3>Buyurtma qabul qilindi!</h3>
+      <div id="successDetails"></div>
+      <div style="display:flex;gap:12px;margin-top:24px;justify-content:center">
+        <a href="dashboard.html" class="btn btn-primary">Mening bronlarim</a>
+        <button class="btn btn-secondary" onclick="closeModal('successModal')">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><div class="logo-icon"><i data-lucide="plane" style="width:22px;height:22px"></i></div>TRAVELUZ</a><p>Premium sayohat platformasi.</p></div>
+        <div class="footer-col"><h4>Sahifalar</h4><ul><li><a href="destinations.html">Yo'nalishlar</a></li><li><a href="hotels.html">Mehmonxonalar</a></li></ul></div>
+        <div class="footer-col"><h4>Yordam</h4><ul><li><a href="contact.html">Aloqa</a></li><li><a href="dashboard.html">Kabinet</a></li></ul></div>
+        <div class="footer-col"><h4>Aloqa</h4><ul><li>+998 90 123 45 67</li><li>info@traveluz.uz</li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 TRAVELUZ</span><span>⚠️ Demo platforma</span></div>
+    </div>
+  </footer>
+  <button class="scroll-top"><i data-lucide="chevron-up" style="width:20px;height:20px"></i></button>
+  <script src="js/storage.js"></script>
+  <script src="js/destinations.js"></script>
+  <script src="js/hotels.js"></script>
+  <script src="js/packages.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
